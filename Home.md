@@ -26,6 +26,7 @@ In order to apply custom themes you'll need to extract them and copy both the .t
 Once you've downloaded the theme you wish to use.  The necessary files will need to be placed in your Windows/Resources/Themes directory.
 You will have to place the contents of the downloaded theme there.  It will include the .theme files and folders containing the .msstyles files resources.
 ![folder structure](https://user-images.githubusercontent.com/32079142/168001037-f59645a3-26b1-412f-84a5-10b25e752a43.png)
+
 Make sure the folders + files are placed in the proper structure.  As in the above example.
 
 🎀 Removing ribbon menu from Explorer Windows 10
@@ -33,6 +34,7 @@ For Windows 10 you will have to use the program [OldNewExplorer](https://msfn.or
 ![ONE](https://user-images.githubusercontent.com/32079142/168001075-af7f5b14-98bf-40dd-8b30-acd306932b82.png)
 
 🙋 FAQ
+
 Q: My caption buttons haven't changed.  
 A: Check your patching method FAQ and make sure to place the themes in the proper directory.  Retrace the guides steps!
 
@@ -44,8 +46,11 @@ If you get the bottom task pane after applying the theme, Press Alt+Shift+P to h
 ✨  EXTRA INFO! (optional)
 
 [ExcelDarkThemeFix](https://github.com/matafokka/ExcelDarkThemeFix) Fixes Microsoft Excel appearance when a custom dark Windows theme is used
+
 [DARK COLORS REGISTRY FIX](https://github.com/niivu/Windows-10-themes/files/8675351/Dark.Color.Registry.fix.by.niivu.zip)
+
 [Winaero Tweaker](https://winaero.com/download-winaero-tweaker/) (Change fonts and other system tweaks)
+
 [RoundedTB](https://github.com/torchgm/RoundedTB)
 
 💊***I take no responsibility for anyone that doesn't follow the instructions properly and bricks their setup!***
@@ -54,7 +59,3 @@ Enjoy, and long live custo! 💙
 
 Now accepting Donations.
 Buy me a [Ko-fi](https://ko-fi.com/niivu)!
-
-
-
-
