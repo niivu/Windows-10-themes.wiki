@@ -1,4 +1,4 @@
-Welcome to the Windows-10-themes wiki!  For those interested in installing theme for Windows 10.
+Welcome to the Windows-10-themes wiki!  For those interested in installing themes for Windows 10.
 
 ![Windows Themes](https://user-images.githubusercontent.com/32079142/168002857-fe361f5a-afb0-43f8-aee4-555a9c830bd0.png)
 
