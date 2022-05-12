@@ -28,10 +28,6 @@ You will have to place the contents of the downloaded theme there.  It will incl
 ![folder structure](https://user-images.githubusercontent.com/32079142/168001037-f59645a3-26b1-412f-84a5-10b25e752a43.png)
 Make sure the folders + files are placed in the proper structure.  As in the above example.
 
-🎨 APPLYING THIRD PARTY THEMES!
-
-In order to apply custom themes you'll need to extract them and copy both the .theme files and the theme folder which has the name of the theme to C:\Windows\Resources\Themes. If you are using UltraUXThemePatcher then you'll just need to go to Settings > Personalization > Themes and apply the theme. If you are using SecureUXTheme, refer to the site's guide.
-
 🎀 Removing ribbon menu from Explorer Windows 10
 For Windows 10 you will have to use the program [OldNewExplorer](https://msfn.org/board/topic/170375-oldnewexplorer-119/) Extract it, and open the exe. Select the "Use command bar" box and unselect the last two boxes and make sure to install it.
 ![ONE](https://user-images.githubusercontent.com/32079142/168001075-af7f5b14-98bf-40dd-8b30-acd306932b82.png)
