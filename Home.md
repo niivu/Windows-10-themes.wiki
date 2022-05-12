@@ -53,6 +53,10 @@ If you get the bottom task pane after applying the theme, Press Alt+Shift+P to h
 
 [RoundedTB](https://github.com/torchgm/RoundedTB)
 
+[Blank it for Windows 10 or 11.zip](https://github.com/niivu/Windows-10-themes/files/8676805/Blank.it.for.Windows.10.or.11.zip) for a cleaner addressbar.
+
+[TBarIconBlanker.zip](https://github.com/niivu/Windows-10-themes/files/8676818/TBarIconBlanker.zip)
+
 💊***I take no responsibility for anyone that doesn't follow the instructions properly and bricks their setup!***
 
 Enjoy, and long live custo! 💙
